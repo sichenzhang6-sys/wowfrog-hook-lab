@@ -3,17 +3,13 @@ import './globals.css'
 
 export const metadata: Metadata = {
   title: 'WowFrog Hook Lab',
-  description: 'AI Copywriting Hook Generator',
+  description: 'AI-powered viral hook generator for Chinese social media',
 }
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode
-}) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="zh-CN">
-      <body>{children}</body>
+      <body className="font-mono antialiased">{children}</body>
     </html>
   )
 }
